@@ -2,7 +2,7 @@
 
   run.py chuan-bi <file> [--nguoi DS] [--ngay-hop YYYY-MM-DD] [--gio-bat-dau HH:MM] [--so-nguoi N] [--ra THU_MUC]
   run.py kiem-chung <thu_muc_lam_viec>
-  run.py xuat <thu_muc_lam_viec> [--mat-khau MK] [--khong-mo]
+  run.py xuat <thu_muc_lam_viec> [--mat-khau MK] [--link URL] [--kem-pdf] [--khong-mo]   # bản in: bien-ban.docx
   run.py email <thu_muc_lam_viec> [--link URL] [--tu "Tên <email>"]
   run.py nhan-dien-lai <thu_muc_lam_viec> [--nguoi DS]
   run.py dat-ten <thu_muc_lam_viec> S2 "Họ Tên"
@@ -177,9 +177,9 @@ def cmd_verify(a):
 
 
 def cmd_export(a):
+    import build_docx
     import build_emails
     import build_excel
-    import build_pdf
     import build_reader
     import frames
     import verify
@@ -203,13 +203,14 @@ def cmd_export(a):
     else:
         images = {}
     images = {k: v for k, v in images.items() if v}
-    log("▶ Dàn trang bản in PDF")
-    pdf = work / "bien-ban.pdf"
-    info = build_pdf.build(bb, rep, spk, images, pdf, cfg)
+    log("▶ Dàn trang bản in Word (.docx)")
+    docx_path = work / "bien-ban.docx"
+    info = build_docx.build(bb, rep, spk, images, docx_path, cfg, pdf=a.kem_pdf)
     if info.get("vuot_trang"):
         log(f"⚠ Bản in vẫn {info['trang']} trang > {cfg['ban_in']['so_trang_toi_da']} ở mức thu gọn tối đa – cần rút gọn nội dung bien-ban.json.")
         return 3
-    log(f"   {info['trang']} trang (mức thu gọn {info['muc_thu_gon']}, trang cuối lấp {int(info['trang_cuoi_lap_day'] * 100)}%)")
+    log(f"   {info['trang']} trang A4 (đếm bằng {info['dem_trang']}; mức thu gọn {info['muc_thu_gon']}, "
+        f"trang cuối lấp {int(info['trang_cuoi_lap_day'] * 100)}%)" + (f"; kèm PDF: {info['pdf']}" if info.get("pdf") else ""))
     log("▶ Bản trình đọc web")
     html = work / "bien-ban-doc.html"
     build_reader.build(bb, rep, spk, images, tr, wave, info, html, cfg, a.mat_khau)
@@ -218,15 +219,18 @@ def cmd_export(a):
     build_excel.build(bb, xlsx, cfg)
     log("▶ Email giao việc (chưa gửi)")
     idx, missing = build_emails.build(bb, work, cfg, a.link)
-    write_json(work / "ket-qua.json", {"pdf": str(pdf), "html": str(html), "excel": str(xlsx), "pdf_info": info,
-                                       "email": str(work / "email" / "danh-sach-email.json"), "thieu_email": missing,
-                                       "khoa_mat_khau": bool(a.mat_khau)})
-    log(f"✔ Bản in: {pdf}\n✔ Bản trình đọc: {html}{' (đã khoá mật khẩu)' if a.mat_khau else ''}\n✔ Excel: {xlsx}\n"
+    old_pdf = work / "bien-ban.pdf"  # bản in cũ dạng PDF (phiên bản skill trước) – xoá để khỏi nhầm
+    if old_pdf.exists() and not info.get("pdf"):
+        old_pdf.unlink()
+    write_json(work / "ket-qua.json", {"docx": str(docx_path), "pdf": info.get("pdf"), "html": str(html), "excel": str(xlsx),
+                                       "ban_in": info, "email": str(work / "email" / "danh-sach-email.json"),
+                                       "thieu_email": missing, "khoa_mat_khau": bool(a.mat_khau)})
+    log(f"✔ Bản in (Word): {docx_path}\n✔ Bản trình đọc: {html}{' (đã khoá mật khẩu)' if a.mat_khau else ''}\n✔ Excel: {xlsx}\n"
         f"✔ Email: {len(idx)} người – xem trước: {work / 'email' / 'xem-truoc-email.md'}")
     if missing:
         log(f"⚠ THIẾU EMAIL: {', '.join(missing)} – phải hỏi người dùng bổ sung trước khi gửi.")
     if not a.khong_mo:
-        open_file(pdf)
+        open_file(docx_path)
         open_file(html)
     return 0
 
@@ -312,6 +316,7 @@ def main(argv=None):
     p.add_argument("--mat-khau")
     p.add_argument("--link")
     p.add_argument("--khong-mo", action="store_true")
+    p.add_argument("--kem-pdf", action="store_true", help="xuất thêm bien-ban.pdf từ Word (cần Microsoft Word)")
     p = sub.add_parser("email")
     p.add_argument("work")
     p.add_argument("--link")

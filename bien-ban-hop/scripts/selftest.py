@@ -94,7 +94,19 @@ def main(full=False):
         rc = run_cli("xuat", w, "--khong-mo")
         assert rc == 0, f"xuat trả mã {rc}"
         res = read_json(w / "ket-qua.json")
-        assert res["pdf_info"]["trang"] <= 4, f"PDF {res['pdf_info']['trang']} trang"
+        bi = res["ban_in"]
+        assert bi["trang"] <= 4, f"bản in {bi['trang']} trang"
+        assert (w / "bien-ban.docx").exists() and not (w / "bien-ban.pdf").exists(), "bản in phải là .docx (không kèm PDF nếu không yêu cầu)"
+        import docx as _docx
+        d = _docx.Document(str(w / "bien-ban.docx"))
+        sec = d.sections[0]
+        assert abs(sec.page_width.mm - 210) < 1 and abs(sec.left_margin.mm - 30) < 1, "khổ A4 / lề trái 30 mm (NĐ 30)"
+        body_xml = d.element.xml
+        foot_xml = sec.footer._element.xml
+        assert "Times New Roman" in body_xml and "NUMPAGES" in foot_xml and "PAGE" in foot_xml, "thiếu font hoặc chân trang Trang x/y"
+        alltext = "\n".join(p.text for p in d.paragraphs) + "\n".join(c.text for t in d.tables for r in t.rows for c in r.cells)
+        for must in ("CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", "BIÊN BẢN HỌP", "III. DIỄN BIẾN CUỘC HỌP", "Chưa xác định", "THƯ KÝ", "CHỦ TRÌ"):
+            assert must in alltext, f"bản Word thiếu “{must}”"
         from openpyxl import load_workbook
         wb = load_workbook(w / "viec-can-lam.xlsx")
         ws = wb["Việc cần làm"]
@@ -110,8 +122,24 @@ def main(full=False):
             assert b"\r\r\n" not in raw and raw.count(b"\r\n") > 5 and b"BEGIN:VEVENT" in raw, f"{f.name} sai chuẩn CRLF/iCalendar"
         html = (w / "bien-ban-doc.html").read_text(encoding="utf-8")
         assert "QUAN TRỌNG" in html and "Literata" in html
-        return f"PDF {res['pdf_info']['trang']} trang; Excel có danh sách chọn + tô đỏ + sheet theo người; 2 .eml, 2 .ics đúng chuẩn CRLF"
-    case("P", "Xuất đủ PDF + bản đọc + Excel + email", t_export)
+        return (f"Word {bi['trang']} trang A4 (đếm bằng {bi['dem_trang']}), lề NĐ 30, Trang x/y; "
+                "Excel có danh sách chọn + tô đỏ + sheet theo người; 2 .eml, 2 .ics đúng chuẩn CRLF")
+    case("P", "Xuất đủ bản in Word + bản đọc + Excel + email", t_export)
+
+    def t_docx_pdf():
+        w = ctx["w"]
+        write_json(w / "bien-ban.json", gold)
+        assert run_cli("xuat", w, "--khong-mo", "--kem-pdf") == 0
+        res = read_json(w / "ket-qua.json")
+        if res["ban_in"]["dem_trang"] != "Microsoft Word":
+            return "Bỏ qua: máy không có Word nên không xuất kèm PDF (bản .docx vẫn tạo bình thường)"
+        from pypdf import PdfReader
+        n = len(PdfReader(res["pdf"]).pages)
+        assert n == res["ban_in"]["trang"], f"PDF {n} trang ≠ Word đếm {res['ban_in']['trang']}"
+        run_cli("xuat", w, "--khong-mo")
+        assert not (w / "bien-ban.pdf").exists(), "PDF cũ phải được xoá khi không yêu cầu"
+        return f"Word → PDF {n} trang, khớp số trang Word đếm; xuất lại không --kem-pdf thì xoá PDF cũ"
+    case("P", "Tuỳ chọn --kem-pdf (Word → PDF)", t_docx_pdf)
 
     # ---------------- chống bịa / bỏ sót
     def expect_block(mut, needle):
@@ -279,7 +307,7 @@ def main(full=False):
             assert rc == 0, "xuất MP3 bị chặn – xem " + str(w / "kiem-chung.md")
             assert (w / "anh" / "dang-song.png").exists()
             res = read_json(w / "ket-qua.json")
-            return f"Phiên âm + {len(read_json(w / 'speakers.json'))} cụm giọng; hình minh hoạ + sóng âm; PDF {res['pdf_info']['trang']} trang"
+            return f"Phiên âm + {len(read_json(w / 'speakers.json'))} cụm giọng; hình minh hoạ + sóng âm; Word {res['ban_in']['trang']} trang"
         case("A", "MP3: phiên âm, minh hoạ, sóng âm, xuất", t_mp3)
 
     # ---------------- báo cáo

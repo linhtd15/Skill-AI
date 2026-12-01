@@ -51,4 +51,4 @@ Mọi trường không có trong bản ghi/ghi chú → `null` (không bịa). T
 | `phu_trach` | Có trong `nguoi_tham_gia`; VÀ (người nói của trích dẫn chính là người đó + câu có cụm tự nhận "em sẽ / tôi nhận / để em…") HOẶC tên người đó xuất hiện trong câu trích. |
 | `han` | Chỉ khi `han_goc` xuất hiện trong câu trích. Ngày tương đối chỉ quy đổi khi có `meta.ngay_hop`; script tự tính lại và so khớp. "cuối tuần", "tuần sau" (không có thứ) → mơ hồ, để `han: null`. |
 | Từ khoá | Mọi đoạn chứa từ khoá trong `config.json → kiem_chung.tu_khoa_bat_buoc` phải được trích ở đâu đó hoặc nằm trong `bo_qua` kèm lý do. |
-| `chu_de` | Mỗi chủ đề ≥ 1 trích dẫn; đánh `"chinh": true` cho câu tiêu biểu (dùng làm ảnh chụp và câu in nghiêng trong PDF). |
+| `chu_de` | Mỗi chủ đề ≥ 1 trích dẫn; đánh `"chinh": true` cho câu tiêu biểu (dùng làm ảnh chụp và câu in nghiêng trong bản in Word). |

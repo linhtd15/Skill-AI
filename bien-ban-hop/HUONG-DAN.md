@@ -4,7 +4,7 @@ Agent đọc bản ghi cuộc họp (transcript, ghi âm hoặc video), viết b
 
 | Đầu ra | Tên file | Dùng để |
 |---|---|---|
-| Bản in A4 (≤ 4 trang) | `bien-ban.pdf` | In, trình ký |
+| Bản in A4 (≤ 4 trang), file Word | `bien-ban.docx` | Sửa, in, trình ký (thể thức NĐ 30, chân trang "Trang x/y") |
 | Bản trình đọc web | `bien-ban-doc.html` | Đọc trên điện thoại; đăng lên claude.ai để lấy link chia sẻ |
 | Bảng việc cần làm | `viec-can-lam.xlsx` | Theo dõi trạng thái, tô đỏ việc quá hạn, tổng hợp theo người |
 | Email giao việc | thư mục `email/` | Mỗi người một thư, kèm phiếu giao việc Excel và lịch nhắc hạn `.ics` |
@@ -39,7 +39,7 @@ Nguyễn Thu Hà,ha@congty.vn,Marketing
 Claude sẽ:
 1. Phiên âm (video 1 giờ mất khoảng 15–30 phút trên máy thường), tách giọng, nhận tên người nói. **Ai chưa rõ tên, Claude sẽ hỏi bạn** kèm câu nói mẫu.
 2. Viết biên bản, chạy **kiểm chứng tự động**. Kiểm chứng sẽ **chặn** nếu: trích dẫn không có trong bản ghi; người phụ trách không được nêu tên hoặc không tự nhận; thời hạn không được nói trong họp; còn câu "chốt / thống nhất / giao / em sẽ / trước ngày…" chưa được đưa vào.
-3. Mở bản PDF và bản đọc web. Nói "cho tôi link" để đăng bản đọc lên claude.ai (riêng tư).
+3. Mở bản in Word (`bien-ban.docx`) và bản đọc web. Nói "cho tôi link" để đăng bản đọc lên claude.ai (riêng tư). Cần thêm bản PDF thì nói "xuất kèm PDF".
 4. Cho bạn xem trước toàn bộ email giao việc và hỏi: **Gửi ngay / Chỉ tạo nháp / Sửa / Chưa gửi**. Không có gì được gửi nếu bạn chưa đồng ý.
 
 ## 3. Gửi email qua Gmail

@@ -22,7 +22,7 @@ Step "2/5 Tạo môi trường Python 3.12"
 if (-not (Test-Path "$R\venv\Scripts\python.exe")) { & $uv venv --python 3.12 "$R\venv" }
 $Py = "$R\venv\Scripts\python.exe"
 
-Step "3/5 Cài thư viện (Whisper, ffmpeg, Excel, PDF...)"
+Step "3/5 Cài thư viện (Whisper, ffmpeg, Word, Excel...)"
 & $uv pip install --python $Py -r "$Skill\requirements.txt"
 
 Step "4/5 Tải mô hình tách giọng (~40 MB)"

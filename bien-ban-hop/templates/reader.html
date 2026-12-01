@@ -304,7 +304,7 @@ function render(){
     (g.ao_giac.length?'<h3>Câu phiên âm bị loại (ảo giác khi có nhạc nền)</h3><ul class="sum">'+g.ao_giac.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul>':'')+
     (g.canh_bao.length?'<h3>Cảnh báo</h3><ul class="sum">'+g.canh_bao.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul>':'')+
     (g.dang_song?'<h3>Dạng sóng bản ghi</h3><figure><img src="'+g.dang_song+'" alt="Dạng sóng toàn bộ bản ghi âm"><figcaption>Dạng sóng thật của bản ghi; số đánh dấu chủ đề.</figcaption></figure>':'')+
-    '<p class="small">Biên bản do trợ lý AI lập nháp từ bản ghi; mốc giờ dạng mm:ss là thời điểm trên bản ghi. Bản in A4 ('+esc(g.ban_in)+') gửi kèm dạng PDF.</p></section>');
+    '<p class="small">Biên bản do trợ lý AI lập nháp từ bản ghi; mốc giờ dạng mm:ss là thời điểm trên bản ghi. Bản in A4 ('+esc(g.ban_in)+') là file Word (.docx) gửi kèm.</p></section>');
   $("app").innerHTML=S.join("");
   $("dock").hidden=false;
   bindPlan(); onScroll();
