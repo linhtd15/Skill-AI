@@ -1,0 +1,1080 @@
+{
+ "_ghi_chu": "Ví dụ đầy đủ: Kế hoạch triển khai QĐ 1949/QĐ-TTg (CSDL lớn về pháp luật) – Bộ NN&MT, tháng 12/2026",
+ "co_quan": [
+  "BỘ NÔNG NGHIỆP",
+  "VÀ MÔI TRƯỜNG"
+ ],
+ "van_ban": [
+  {
+   "ten_file": "01_Du thao QD va Ke hoach trien khai QD 1949.docx",
+   "phan": [
+    {
+     "kho": "doc",
+     "khoi": [
+      {
+       "loai": "tieu_de",
+       "so": "Số:        /QĐ-BNNMT",
+       "ngay": "Hà Nội, ngày      tháng      năm 2026"
+      },
+      {
+       "loai": "trong"
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "QUYẾT ĐỊNH"
+       ],
+       "dam": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Ban hành Kế hoạch triển khai Quyết định số 1949/QĐ-TTg ngày 08/10/2026",
+        "của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng",
+        "Cơ sở dữ liệu lớn về pháp luật”"
+       ],
+       "dam": true,
+       "gach_duoi": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG"
+       ],
+       "dam": true,
+       "truoc": 12
+      },
+      {
+       "loai": "doan",
+       "text": "Căn cứ Nghị định số 35/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường [kiểm tra văn bản sửa đổi, bổ sung (nếu có)];",
+       "nghieng": true
+      },
+      {
+       "loai": "doan",
+       "text": "Căn cứ Quyết định số 1949/QĐ-TTg ngày 08 tháng 10 năm 2026 của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng Cơ sở dữ liệu lớn về pháp luật”;",
+       "nghieng": true
+      },
+      {
+       "loai": "doan",
+       "text": "Theo đề nghị của Vụ trưởng Vụ Pháp chế.",
+       "nghieng": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "QUYẾT ĐỊNH:"
+       ],
+       "dam": true,
+       "truoc": 6
+      },
+      {
+       "loai": "doan",
+       "text": "**Điều 1.** Ban hành kèm theo Quyết định này Kế hoạch triển khai Quyết định số 1949/QĐ-TTg ngày 08/10/2026 của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng Cơ sở dữ liệu lớn về pháp luật”."
+      },
+      {
+       "loai": "doan",
+       "text": "**Điều 2.** Quyết định này có hiệu lực kể từ ngày ký."
+      },
+      {
+       "loai": "doan",
+       "text": "**Điều 3.** Chánh Văn phòng Bộ, Vụ trưởng Vụ Pháp chế, Cục trưởng Cục Chuyển đổi số, Vụ trưởng Vụ Kế hoạch - Tài chính, Vụ trưởng Vụ Tổ chức cán bộ, Thủ trưởng các đơn vị thuộc Bộ và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+      },
+      {
+       "loai": "ky",
+       "noi_nhan": [
+        "- Như Điều 3;",
+        "- Bộ trưởng (để b/c);",
+        "- Các Thứ trưởng;",
+        "- Bộ Tư pháp (Cục Công nghệ thông tin) (để phối hợp);",
+        "- Cổng Thông tin điện tử Bộ NN&MT;",
+        "- Lưu: VT, PC."
+       ],
+       "chuc_vu": [
+        "KT. BỘ TRƯỞNG",
+        "THỨ TRƯỞNG"
+       ],
+       "ten": "[Họ và tên Thứ trưởng phụ trách]"
+      }
+     ]
+    },
+    {
+     "kho": "doc",
+     "khoi": [
+      {
+       "loai": "tieu_de"
+      },
+      {
+       "loai": "trong"
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "KẾ HOẠCH"
+       ],
+       "dam": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Triển khai Quyết định số 1949/QĐ-TTg ngày 08/10/2026",
+        "của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng",
+        "Cơ sở dữ liệu lớn về pháp luật”"
+       ],
+       "dam": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "(Ban hành kèm theo Quyết định số [số]/QĐ-BNNMT ngày [ngày]/12/2026",
+        "của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+       ],
+       "nghieng": true,
+       "gach_duoi": true
+      },
+      {
+       "loai": "muc",
+       "text": "I. MỤC ĐÍCH, YÊU CẦU"
+      },
+      {
+       "loai": "muc",
+       "text": "1. Mục đích"
+      },
+      {
+       "loai": "doan",
+       "text": "- Tổ chức triển khai đầy đủ, kịp thời, hiệu quả các nhiệm vụ Thủ tướng Chính phủ giao các bộ, cơ quan ngang bộ tại Quyết định số 1949/QĐ-TTg ngày 08/10/2026 phê duyệt “Đề án xây dựng Cơ sở dữ liệu lớn về pháp luật” (sau đây gọi là Đề án) và hướng dẫn của Bộ Tư pháp tại Công văn số 9257/BTP-CNTT ngày 18/11/2026."
+      },
+      {
+       "loai": "doan",
+       "text": "- Xác định rõ nhiệm vụ, đơn vị chủ trì, đơn vị phối hợp, sản phẩm đầu ra, thời hạn hoàn thành và nguồn lực bảo đảm thực hiện; làm căn cứ để theo dõi, đôn đốc, kiểm tra, báo cáo kết quả thực hiện Đề án tại Bộ."
+      },
+      {
+       "loai": "doan",
+       "text": "- Bảo đảm dữ liệu pháp luật thuộc phạm vi quản lý của Bộ được số hóa, làm sạch, chuẩn hóa, sẵn sàng kết nối, chia sẻ, đồng bộ về Cơ sở dữ liệu lớn về pháp luật; khai thác hiệu quả Cơ sở dữ liệu lớn về pháp luật phục vụ công tác xây dựng, thi hành pháp luật và quản lý nhà nước của Bộ."
+      },
+      {
+       "loai": "muc",
+       "text": "2. Yêu cầu"
+      },
+      {
+       "loai": "doan",
+       "text": "- Bám sát mục tiêu, quan điểm, nhiệm vụ, giải pháp và lộ trình của Đề án; phù hợp với chức năng, nhiệm vụ của các đơn vị thuộc Bộ; lồng ghép với các kế hoạch chuyển đổi số, kế hoạch công tác hằng năm của Bộ."
+      },
+      {
+       "loai": "doan",
+       "text": "- Việc thu thập, tích hợp dữ liệu về Cơ sở dữ liệu lớn về pháp luật không thay thế dữ liệu gốc của Bộ. Đơn vị quản lý dữ liệu chịu trách nhiệm toàn diện về tính “đúng, đủ, sạch, sống”, giá trị pháp lý của dữ liệu cung cấp; bảo đảm an ninh mạng, an ninh dữ liệu, bảo vệ bí mật nhà nước và duy trì cập nhật thường xuyên."
+      },
+      {
+       "loai": "doan",
+       "text": "- Thủ trưởng các đơn vị trực tiếp chỉ đạo và chịu trách nhiệm trước Bộ trưởng về tiến độ, chất lượng các nhiệm vụ được giao; bảo đảm phối hợp chặt chẽ giữa các đơn vị thuộc Bộ và với Bộ Tư pháp, các bộ, cơ quan có liên quan."
+      },
+      {
+       "loai": "muc",
+       "text": "II. MỤC TIÊU"
+      },
+      {
+       "loai": "muc",
+       "text": "1. Năm 2027"
+      },
+      {
+       "loai": "doan",
+       "text": "- Hoàn thành rà soát, lập Danh mục dữ liệu pháp luật của Bộ gửi Bộ Tư pháp trước ngày 15/01/2027."
+      },
+      {
+       "loai": "doan",
+       "text": "- 100% văn bản quy phạm pháp luật do Bộ trưởng ban hành và do Bộ chủ trì soạn thảo được số hóa, làm sạch, chuẩn hóa trên Cơ sở dữ liệu quốc gia về pháp luật trong Quý II/2027."
+      },
+      {
+       "loai": "doan",
+       "text": "- 100% hồ sơ xây dựng văn bản quy phạm pháp luật của các văn bản do Bộ chủ trì soạn thảo, ban hành từ ngày 30/4/2025 được số hóa, tích hợp vào Nền tảng số Pháp luật Việt Nam trong Quý IV/2027."
+      },
+      {
+       "loai": "muc",
+       "text": "2. Năm 2028 - 2030"
+      },
+      {
+       "loai": "doan",
+       "text": "- Hoàn thành số hóa, chuẩn hóa dữ liệu theo dõi thi hành, kiểm tra, rà soát văn bản (Quý I/2028) và văn bản hành chính của Bộ (Quý IV/2028); 100% nguồn dữ liệu pháp luật thuộc phạm vi quản lý của Bộ được kết nối, đồng bộ với Cơ sở dữ liệu lớn về pháp luật."
+      },
+      {
+       "loai": "doan",
+       "text": "- Khai thác hiệu quả các dịch vụ dữ liệu, phân tích dữ liệu pháp luật phục vụ công tác xây dựng, thi hành pháp luật và chỉ đạo, điều hành của Bộ."
+      },
+      {
+       "loai": "muc",
+       "text": "III. NHIỆM VỤ"
+      },
+      {
+       "loai": "doan",
+       "text": "Các nhiệm vụ cụ thể, đơn vị chủ trì, đơn vị phối hợp, sản phẩm và thời hạn hoàn thành được xác định chi tiết tại Phụ lục kèm theo Kế hoạch này, gồm 08 nhóm nhiệm vụ:"
+      },
+      {
+       "loai": "doan",
+       "text": "1. Tổ chức triển khai, quán triệt và bảo đảm điều kiện thực hiện Đề án."
+      },
+      {
+       "loai": "doan",
+       "text": "2. Rà soát, lập Danh mục dữ liệu pháp luật thuộc phạm vi quản lý của Bộ."
+      },
+      {
+       "loai": "doan",
+       "text": "3. Số hóa, làm sạch, chuẩn hóa dữ liệu trên các cơ sở dữ liệu, hệ thống thông tin do Bộ Tư pháp chủ trì."
+      },
+      {
+       "loai": "doan",
+       "text": "4. Số hóa, chuẩn hóa dữ liệu trong các hệ thống thông tin, cơ sở dữ liệu thuộc phạm vi quản lý của Bộ."
+      },
+      {
+       "loai": "doan",
+       "text": "5. Kết nối, áp dụng chuẩn dữ liệu và bảo đảm an ninh mạng, an ninh dữ liệu."
+      },
+      {
+       "loai": "doan",
+       "text": "6. Phát triển nguồn nhân lực."
+      },
+      {
+       "loai": "doan",
+       "text": "7. Khai thác dữ liệu pháp luật; kiểm soát rủi ro."
+      },
+      {
+       "loai": "doan",
+       "text": "8. Kinh phí, chế độ thông tin, báo cáo."
+      },
+      {
+       "loai": "muc",
+       "text": "IV. KINH PHÍ THỰC HIỆN"
+      },
+      {
+       "loai": "doan",
+       "text": "- Kinh phí thực hiện Kế hoạch được bố trí từ nguồn ngân sách nhà nước trong dự toán chi thường xuyên, chi đầu tư của các đơn vị theo phân cấp quản lý ngân sách và các nguồn kinh phí hợp pháp khác theo quy định của pháp luật."
+      },
+      {
+       "loai": "doan",
+       "text": "- Các đơn vị chủ động lồng ghép với các đề án, chương trình, dự án về chuyển đổi số, cơ sở dữ liệu chuyên ngành đã được phê duyệt; lập dự toán theo quy định của pháp luật về ngân sách nhà nước, đầu tư công, khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số."
+      },
+      {
+       "loai": "muc",
+       "text": "V. TỔ CHỨC THỰC HIỆN"
+      },
+      {
+       "loai": "doan",
+       "text": "**1. Vụ Pháp chế** là đơn vị đầu mối, chủ trì, phối hợp với các đơn vị theo dõi, đôn đốc, hướng dẫn triển khai Kế hoạch; làm đầu mối liên hệ với Bộ Tư pháp; tổng hợp, báo cáo Bộ trưởng và Bộ Tư pháp định kỳ hằng quý, hằng năm hoặc đột xuất; đề xuất xử lý các khó khăn, vướng mắc phát sinh."
+      },
+      {
+       "loai": "doan",
+       "text": "**2. Cục Chuyển đổi số** chủ trì các nội dung kỹ thuật: hạ tầng, kết nối, chia sẻ dữ liệu, áp dụng chuẩn dữ liệu, bảo đảm an toàn thông tin, an ninh mạng; hỗ trợ kỹ thuật các đơn vị trong số hóa, chuẩn hóa dữ liệu."
+      },
+      {
+       "loai": "doan",
+       "text": "**3. Văn phòng Bộ** chủ trì số hóa, chuẩn hóa văn bản hành chính trên Hệ thống quản lý văn bản và điều hành, dữ liệu thủ tục hành chính của Bộ; phối hợp cung cấp hồ sơ lưu trữ phục vụ số hóa hồ sơ xây dựng văn bản quy phạm pháp luật."
+      },
+      {
+       "loai": "doan",
+       "text": "**4. Vụ Kế hoạch - Tài chính** chủ trì rà soát, thẩm định, tổng hợp dự toán và tham mưu Lãnh đạo Bộ bố trí kinh phí thực hiện Kế hoạch."
+      },
+      {
+       "loai": "doan",
+       "text": "**5. Vụ Tổ chức cán bộ** chủ trì bồi dưỡng, tập huấn, phát triển nguồn nhân lực về quản trị, khai thác dữ liệu pháp luật."
+      },
+      {
+       "loai": "doan",
+       "text": "**6. Thủ trưởng các đơn vị thuộc Bộ** tổ chức thực hiện các nhiệm vụ được giao; chịu trách nhiệm về tính đầy đủ, chính xác, kịp thời, giá trị pháp lý của dữ liệu thuộc phạm vi quản lý; gửi báo cáo kết quả thực hiện về Vụ Pháp chế trước ngày 10 của tháng cuối quý."
+      },
+      {
+       "loai": "doan",
+       "text": "Trong quá trình thực hiện, nếu có khó khăn, vướng mắc hoặc cần sửa đổi, bổ sung Kế hoạch, các đơn vị kịp thời phản ánh về Vụ Pháp chế để tổng hợp, báo cáo Bộ trưởng xem xét, quyết định./."
+      }
+     ]
+    },
+    {
+     "kho": "ngang",
+     "khoi": [
+      {
+       "loai": "giua",
+       "dong": [
+        "PHỤ LỤC"
+       ],
+       "dam": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "DANH MỤC NHIỆM VỤ TRIỂN KHAI QUYẾT ĐỊNH SỐ 1949/QĐ-TTg NGÀY 08/10/2026 CỦA THỦ TƯỚNG CHÍNH PHỦ",
+        "PHÊ DUYỆT “ĐỀ ÁN XÂY DỰNG CƠ SỞ DỮ LIỆU LỚN VỀ PHÁP LUẬT”"
+       ],
+       "dam": true,
+       "co": 13
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "(Kèm theo Kế hoạch ban hành kèm theo Quyết định số [số]/QĐ-BNNMT ngày [ngày]/12/2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+       ],
+       "nghieng": true,
+       "co": 13,
+       "gach_duoi": true
+      },
+      {
+       "loai": "trong"
+      },
+      {
+       "loai": "bang",
+       "nhiem_vu": true,
+       "cot": [
+        {
+         "ten": "STT",
+         "rong": 1.2,
+         "can": "giua"
+        },
+        {
+         "ten": "Nhiệm vụ",
+         "rong": 8.3
+        },
+        {
+         "ten": "Đơn vị chủ trì",
+         "rong": 3.5
+        },
+        {
+         "ten": "Đơn vị phối hợp",
+         "rong": 4.0
+        },
+        {
+         "ten": "Sản phẩm, kết quả",
+         "rong": 4.6
+        },
+        {
+         "ten": "Thời hạn hoàn thành",
+         "rong": 2.6,
+         "can": "giua"
+        },
+        {
+         "ten": "Căn cứ",
+         "rong": 3.4,
+         "nghieng": true,
+         "co": 10
+        }
+       ],
+       "dong": [
+        [
+         "I",
+         "Tổ chức triển khai, quán triệt và bảo đảm điều kiện thực hiện Đề án"
+        ],
+        [
+         "1",
+         "Xây dựng, trình Bộ trưởng ban hành Kế hoạch triển khai Quyết định số 1949/QĐ-TTg của Bộ.",
+         "Vụ Pháp chế",
+         "Cục Chuyển đổi số, Văn phòng Bộ, Vụ Kế hoạch - Tài chính, các đơn vị thuộc Bộ",
+         "Quyết định của Bộ trưởng ban hành Kế hoạch",
+         "Trước ngày 31/12/2026",
+         "Mục 1 PL I CV 9257; điểm đ khoản 2 mục IV Điều 1 QĐ 1949"
+        ],
+        [
+         "2",
+         "Cử 01 đơn vị đầu mối theo dõi, điều phối triển khai Đề án (ghi rõ lãnh đạo phụ trách, chuyên viên đầu mối, số điện thoại) gửi Bộ Tư pháp (qua Cục Công nghệ thông tin).",
+         "Vụ Pháp chế",
+         "Cục Chuyển đổi số",
+         "Công văn của Bộ gửi Bộ Tư pháp",
+         "Trước ngày 31/12/2026",
+         "Mục 4 CV 9257"
+        ],
+        [
+         "3",
+         "Quán triệt, tuyên truyền, phổ biến mục tiêu, quan điểm, nhiệm vụ, giải pháp của Đề án đến các đơn vị thuộc Bộ; nâng cao nhận thức, trách nhiệm của người đứng đầu trong xây dựng, quản lý, chia sẻ và khai thác dữ liệu pháp luật.",
+         "Vụ Pháp chế",
+         "Văn phòng Bộ, Cục Chuyển đổi số, các đơn vị thuộc Bộ",
+         "Văn bản quán triệt; tin, bài trên Cổng Thông tin điện tử của Bộ",
+         "Quý I/2027",
+         "Mục 1 CV 9257"
+        ],
+        [
+         "II",
+         "Rà soát, lập Danh mục dữ liệu pháp luật thuộc phạm vi quản lý của Bộ"
+        ],
+        [
+         "4",
+         "Rà soát, đánh giá hiện trạng hồ sơ, tài liệu, dữ liệu pháp luật và các cơ sở dữ liệu, hệ thống thông tin có liên quan; các đơn vị điền số liệu theo biểu mẫu tại Phụ lục II Công văn số 9257/BTP-CNTT (nhóm dữ liệu, khối lượng, định dạng, hiện trạng số hóa, khả năng kết nối) gửi Vụ Pháp chế.",
+         "Các đơn vị thuộc Bộ (theo phạm vi quản lý)",
+         "Vụ Pháp chế, Cục Chuyển đổi số, Văn phòng Bộ",
+         "Biểu thống kê của từng đơn vị; tài liệu thiết kế/mô tả cấu trúc dữ liệu (nếu đã có hệ thống)",
+         "Trước ngày 08/01/2027",
+         "Mục 2.2 CV 9257; PL II CV 9257"
+        ],
+        [
+         "5",
+         "Tổng hợp, hoàn thiện Danh mục dữ liệu pháp luật của Bộ gửi Bộ Tư pháp để đối soát, thống nhất phương án thu thập tự động (API/tích hợp) hoặc tiếp nhận thủ công.",
+         "Vụ Pháp chế",
+         "Cục Chuyển đổi số, các đơn vị thuộc Bộ",
+         "Công văn kèm Danh mục dữ liệu pháp luật của Bộ",
+         "Trước ngày 15/01/2027",
+         "Mục 2 PL I CV 9257"
+        ],
+        [
+         "III",
+         "Số hóa, làm sạch, chuẩn hóa dữ liệu trên các cơ sở dữ liệu, hệ thống thông tin do Bộ Tư pháp chủ trì"
+        ],
+        [
+         "6",
+         "Số hóa, làm sạch, chuẩn hóa dữ liệu văn bản quy phạm pháp luật do Bộ trưởng ban hành và do Bộ chủ trì soạn thảo trên Cơ sở dữ liệu quốc gia về pháp luật; rà soát, cập nhật đầy đủ văn bản còn thiếu, sai, chưa cập nhật hiệu lực.",
+         "Vụ Pháp chế",
+         "Văn phòng Bộ, Cục Chuyển đổi số, các đơn vị chủ trì soạn thảo",
+         "Dữ liệu văn bản quy phạm pháp luật của Bộ được số hóa đầy đủ, chuẩn hóa trên Cơ sở dữ liệu quốc gia về pháp luật",
+         "Quý II/2027",
+         "Mục 3.1 PL I CV 9257; mục 3.1(2) PL II QĐ 1949"
+        ],
+        [
+         "7",
+         "Số hóa, chuẩn hóa hồ sơ xây dựng văn bản quy phạm pháp luật do Bộ chủ trì soạn thảo, ưu tiên hồ sơ của văn bản ban hành từ ngày 30/4/2025, cập nhật lên Nền tảng số Pháp luật Việt Nam. Đối với văn bản ban hành trước ngày 30/4/2025, thực hiện theo yêu cầu, điều kiện của Bộ.",
+         "Các đơn vị chủ trì soạn thảo văn bản quy phạm pháp luật",
+         "Vụ Pháp chế (đầu mối tổng hợp, hướng dẫn), Văn phòng Bộ (lưu trữ), Cục Chuyển đổi số",
+         "100% hồ sơ của văn bản ban hành từ ngày 30/4/2025 được số hóa, tích hợp vào Nền tảng số Pháp luật Việt Nam",
+         "Quý IV/2027",
+         "Mục 3.2 PL I CV 9257; mục 3.1(4) PL II QĐ 1949"
+        ],
+        [
+         "8",
+         "Số hóa, làm sạch, chuẩn hóa văn bản, tài liệu nghiệp vụ, hướng dẫn phổ biến, giáo dục pháp luật thuộc lĩnh vực quản lý của Bộ trên Cơ sở dữ liệu phổ biến, giáo dục pháp luật và hòa giải cơ sở.",
+         "Vụ Pháp chế",
+         "Các đơn vị thuộc Bộ, Cục Chuyển đổi số",
+         "Tài liệu phổ biến, giáo dục pháp luật của Bộ được cập nhật, chuẩn hóa",
+         "Quý IV/2027",
+         "Mục 3.3 PL I CV 9257; mục 3.1(6) PL II QĐ 1949"
+        ],
+        [
+         "9",
+         "Số hóa, làm sạch, chuẩn hóa văn bản, tài liệu triển khai thi hành, theo dõi thi hành, hướng dẫn áp dụng, kết quả sơ kết, tổng kết thi hành văn bản quy phạm pháp luật; văn bản, tài liệu kiểm tra, rà soát văn bản (gồm kết quả tổng rà soát) trên Nền tảng số Pháp luật Việt Nam.",
+         "Vụ Pháp chế",
+         "Các đơn vị thuộc Bộ, Cục Chuyển đổi số",
+         "Dữ liệu theo dõi thi hành, kiểm tra, rà soát văn bản của Bộ được số hóa, chuẩn hóa",
+         "Quý I/2028",
+         "Mục 3.4 PL I CV 9257; mục 3.1(7) PL II QĐ 1949"
+        ],
+        [
+         "10",
+         "Rà soát, cập nhật trả lời các phản ánh, kiến nghị về văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trên Hệ thống thông tin tiếp nhận, xử lý phản ánh, kiến nghị về văn bản quy phạm pháp luật; hoàn thành xử lý tồn đọng, sau đó cập nhật thường xuyên.",
+         "Vụ Pháp chế (tiếp nhận, phân công)",
+         "Các đơn vị chủ trì soạn thảo, quản lý lĩnh vực (trả lời theo phân công)",
+         "Phản ánh, kiến nghị thuộc thẩm quyền được trả lời, cập nhật đầy đủ trên Hệ thống",
+         "Quý II/2027 và thường xuyên",
+         "Mục 3.5 PL I CV 9257; mục 3.1(10) PL II QĐ 1949"
+        ],
+        [
+         "IV",
+         "Số hóa, chuẩn hóa dữ liệu trong các hệ thống thông tin, cơ sở dữ liệu thuộc phạm vi quản lý của Bộ"
+        ],
+        [
+         "11",
+         "Số hóa, làm sạch, chuẩn hóa văn bản hành chính của Bộ (nghị quyết, chỉ thị, quy chế, quy định, chương trình, kế hoạch) trên Hệ thống quản lý văn bản và điều hành, sẵn sàng đồng bộ về Cơ sở dữ liệu lớn về pháp luật.",
+         "Văn phòng Bộ",
+         "Cục Chuyển đổi số, các đơn vị thuộc Bộ",
+         "Văn bản hành chính của Bộ được số hóa, chuẩn hóa và đồng bộ",
+         "Quý IV/2028",
+         "Mục 4.4 PL I CV 9257; mục 3.1(8) PL II QĐ 1949"
+        ],
+        [
+         "12",
+         "Phối hợp với Bộ Công an, Văn phòng Chính phủ, Bộ Tư pháp chuẩn hóa dữ liệu thủ tục hành chính thuộc phạm vi quản lý của Bộ trên Cơ sở dữ liệu quốc gia về thủ tục hành chính để đồng bộ về Cơ sở dữ liệu lớn về pháp luật.",
+         "Văn phòng Bộ",
+         "Cục Chuyển đổi số, các đơn vị có thủ tục hành chính",
+         "Dữ liệu thủ tục hành chính của Bộ được chuẩn hóa, sẵn sàng đồng bộ",
+         "Quý II/2027",
+         "Mục 3.1(11) PL II QĐ 1949 (CV 9257 mục 4.7 ghi Quý IV/2027)"
+        ],
+        [
+         "V",
+         "Kết nối, áp dụng chuẩn dữ liệu và bảo đảm an ninh mạng, an ninh dữ liệu"
+        ],
+        [
+         "13",
+         "Phối hợp với Bộ Tư pháp thống nhất phương án kết nối, chia sẻ, đồng bộ dữ liệu giữa hệ thống thông tin, cơ sở dữ liệu của Bộ với Cơ sở dữ liệu lớn về pháp luật; áp dụng kiến trúc, chuẩn dữ liệu pháp luật, chuẩn đặc tả và từ điển thuật ngữ pháp lý do Bộ Tư pháp ban hành.",
+         "Cục Chuyển đổi số",
+         "Vụ Pháp chế, Văn phòng Bộ, các đơn vị quản lý hệ thống thông tin",
+         "Phương án kết nối được thống nhất; dữ liệu tuân thủ chuẩn dữ liệu pháp luật",
+         "Sau khi đối soát Danh mục với Bộ Tư pháp; áp dụng chuẩn sau khi Bộ Tư pháp ban hành (dự kiến Quý II, Quý III/2027)",
+         "Mục 2.3 CV 9257; mục 1.2, 1.3 PL II QĐ 1949"
+        ],
+        [
+         "14",
+         "Bố trí hạ tầng kỹ thuật, bảo đảm an toàn hệ thống thông tin theo cấp độ đối với các hệ thống thông tin của Bộ có kết nối với Cơ sở dữ liệu lớn về pháp luật; phối hợp kiểm tra, đánh giá an ninh mạng trước khi kết nối và định kỳ.",
+         "Cục Chuyển đổi số",
+         "Các đơn vị quản lý hệ thống thông tin; Bộ Công an",
+         "Hệ thống bảo đảm an toàn thông tin theo cấp độ; báo cáo kiểm tra, đánh giá",
+         "Từ Quý IV/2027 và thường xuyên",
+         "Mục 2.4, mục 3 CV 9257; mục 6.2 PL II QĐ 1949"
+        ],
+        [
+         "VI",
+         "Phát triển nguồn nhân lực"
+        ],
+        [
+         "15",
+         "Bồi dưỡng, tập huấn nâng cao nhận thức, kỹ năng cho công chức, viên chức làm công tác pháp chế, chuyển đổi số về quản trị, khai phá dữ liệu, khoa học dữ liệu, trí tuệ nhân tạo, an ninh mạng, an ninh dữ liệu.",
+         "Vụ Tổ chức cán bộ",
+         "Cục Chuyển đổi số, Vụ Pháp chế, các cơ sở đào tạo, bồi dưỡng thuộc Bộ",
+         "Các lớp bồi dưỡng, tập huấn",
+         "Thường xuyên",
+         "Mục 6 PL I CV 9257; mục 4.2 PL II QĐ 1949"
+        ],
+        [
+         "16",
+         "Nghiên cứu, áp dụng cơ chế hợp tác giữa cơ quan nhà nước, doanh nghiệp công nghệ và cơ sở đào tạo, nghiên cứu nhằm phát triển đội ngũ chuyên gia dữ liệu pháp luật chất lượng cao.",
+         "Cục Chuyển đổi số",
+         "Vụ Tổ chức cán bộ, Vụ Khoa học và Công nghệ, Vụ Pháp chế",
+         "Văn bản, quy định, hướng dẫn hợp tác",
+         "Thường xuyên",
+         "Mục 7 PL I CV 9257; mục 4.3 PL II QĐ 1949"
+        ],
+        [
+         "VII",
+         "Khai thác dữ liệu pháp luật; kiểm soát rủi ro"
+        ],
+        [
+         "17",
+         "Phối hợp với Bộ Tư pháp khai thác các dịch vụ khai thác, phân tích dữ liệu pháp luật phục vụ công tác xây dựng, thi hành pháp luật và quản lý nhà nước của Bộ; nghiên cứu phát triển các sản phẩm, dịch vụ số theo thẩm quyền.",
+         "Cục Chuyển đổi số",
+         "Vụ Pháp chế, các đơn vị thuộc Bộ",
+         "Dịch vụ dữ liệu pháp luật được khai thác, ứng dụng tại Bộ",
+         "Từ Quý I/2028 và thường xuyên",
+         "Mục 8 PL I CV 9257; mục 5.1 PL II QĐ 1949"
+        ],
+        [
+         "18",
+         "Nâng cao trách nhiệm của người đứng đầu, tăng cường nhận thức, đạo đức, chính trị, tư tưởng cho đảng viên, công chức, viên chức trong xây dựng, phát triển, khai thác dữ liệu pháp luật.",
+         "Thủ trưởng các đơn vị thuộc Bộ",
+         "Vụ Tổ chức cán bộ, Đảng ủy Bộ",
+         "Văn bản chỉ đạo; hội nghị, tọa đàm",
+         "Từ Quý IV/2027 và thường xuyên",
+         "Mục 10 PL I CV 9257; mục 7.1 PL II QĐ 1949"
+        ],
+        [
+         "19",
+         "Kiểm tra, giám sát thường xuyên và định kỳ việc khai thác dữ liệu pháp luật phục vụ xây dựng và tổ chức thi hành pháp luật tại Bộ.",
+         "Vụ Pháp chế",
+         "Cục Chuyển đổi số, các đơn vị thuộc Bộ",
+         "Kết quả kiểm tra, giám sát",
+         "Từ Quý IV/2027 và thường xuyên",
+         "Mục 11 PL I CV 9257; mục 7.2 PL II QĐ 1949"
+        ],
+        [
+         "VIII",
+         "Kinh phí, chế độ thông tin, báo cáo"
+        ],
+        [
+         "20",
+         "Lập dự toán kinh phí thực hiện các nhiệm vụ được giao, lồng ghép trong dự toán ngân sách hằng năm và các chương trình, đề án về chuyển đổi số của Bộ; tổng hợp, thẩm định, trình Lãnh đạo Bộ bố trí.",
+         "Các đơn vị chủ trì nhiệm vụ (lập dự toán); Vụ Kế hoạch - Tài chính (tổng hợp)",
+         "Cục Chuyển đổi số, Vụ Pháp chế",
+         "Dự toán kinh phí được bố trí",
+         "Hằng năm, theo tiến độ lập dự toán ngân sách nhà nước",
+         "Mục 2.4 CV 9257; khoản 3 mục IV Điều 1 QĐ 1949"
+        ],
+        [
+         "21",
+         "Báo cáo định kỳ hằng quý tiến độ, kết quả thực hiện: các đơn vị gửi Vụ Pháp chế trước ngày 10 của tháng cuối quý; Vụ Pháp chế tổng hợp, báo cáo Bộ Tư pháp trước ngày 15 của tháng cuối quý. Báo cáo năm lồng ghép trong Báo cáo công tác tư pháp, pháp chế hằng năm của Bộ.",
+         "Vụ Pháp chế",
+         "Các đơn vị thuộc Bộ",
+         "Báo cáo quý, báo cáo năm",
+         "Hằng quý, hằng năm",
+         "Mục 4 CV 9257; điểm đ khoản 2 mục IV Điều 1 QĐ 1949"
+        ]
+       ],
+       "ghi_chu": "Ghi chú: Cột “Căn cứ” phục vụ rà soát nội bộ; có thể lược bỏ khi trình ký. “CV 9257” là Công văn số 9257/BTP-CNTT ngày 18/11/2026 của Bộ Tư pháp; “QĐ 1949” là Quyết định số 1949/QĐ-TTg ngày 08/10/2026 của Thủ tướng Chính phủ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten_file": "02_Du thao To trinh.docx",
+   "phan": [
+    {
+     "kho": "doc",
+     "khoi": [
+      {
+       "loai": "tieu_de",
+       "co_quan": [
+        "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+        "VỤ PHÁP CHẾ"
+       ],
+       "co_quan_chu_quan": true,
+       "co_chu_quan": 12,
+       "rong_trai": 7.4,
+       "so": "Số:        /TTr-PC",
+       "ngay": "Hà Nội, ngày      tháng      năm 2026"
+      },
+      {
+       "loai": "trong"
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "TỜ TRÌNH"
+       ],
+       "dam": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Về việc ban hành Kế hoạch triển khai Quyết định số 1949/QĐ-TTg",
+        "ngày 08/10/2026 của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng",
+        "Cơ sở dữ liệu lớn về pháp luật”"
+       ],
+       "dam": true,
+       "gach_duoi": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Kính gửi: Bộ trưởng (qua Thứ trưởng [phụ trách])"
+       ],
+       "truoc": 12
+      },
+      {
+       "loai": "muc",
+       "text": "1. Sự cần thiết"
+      },
+      {
+       "loai": "doan",
+       "text": "Ngày 08/10/2026, Thủ tướng Chính phủ ban hành Quyết định số 1949/QĐ-TTg phê duyệt “Đề án xây dựng Cơ sở dữ liệu lớn về pháp luật”, trong đó giao các bộ, cơ quan ngang bộ xây dựng, quản lý, cập nhật các cơ sở dữ liệu phù hợp chuẩn dữ liệu pháp luật để chia sẻ với Cơ sở dữ liệu lớn về pháp luật; tổ chức thực hiện kế hoạch triển khai Đề án và báo cáo hằng năm."
+      },
+      {
+       "loai": "doan",
+       "text": "Ngày 18/11/2026, Bộ Tư pháp có Công văn số 9257/BTP-CNTT hướng dẫn triển khai, đề nghị các bộ ban hành Kế hoạch triển khai và cử đơn vị đầu mối trước ngày 31/12/2026; gửi Danh mục dữ liệu pháp luật trước ngày 15/01/2027; báo cáo tiến độ hằng quý trước ngày 15 của tháng cuối quý."
+      },
+      {
+       "loai": "doan",
+       "text": "Để triển khai kịp thời, đúng thời hạn, Vụ Pháp chế đã chủ trì xây dựng dự thảo Quyết định ban hành Kế hoạch triển khai của Bộ."
+      },
+      {
+       "loai": "muc",
+       "text": "2. Quá trình xây dựng"
+      },
+      {
+       "loai": "doan",
+       "text": "Vụ Pháp chế đã rà soát, đối chiếu Quyết định số 1949/QĐ-TTg, Công văn số 9257/BTP-CNTT và Kế hoạch của Bộ Tư pháp (ban hành kèm theo Quyết định số 2472/QĐ-BTP ngày 11/11/2026) để xác định nhiệm vụ của Bộ. [Bổ sung: việc lấy ý kiến các đơn vị – số văn bản, ngày, số ý kiến tiếp thu/giải trình]"
+      },
+      {
+       "loai": "muc",
+       "text": "3. Bố cục, nội dung chính"
+      },
+      {
+       "loai": "doan",
+       "text": "Dự thảo Kế hoạch gồm 05 phần: Mục đích, yêu cầu; Mục tiêu; Nhiệm vụ; Kinh phí thực hiện; Tổ chức thực hiện; kèm Phụ lục 21 nhiệm vụ thuộc 08 nhóm, phân công cụ thể đơn vị chủ trì, phối hợp, sản phẩm và thời hạn. Vụ Pháp chế là đơn vị đầu mối; Cục Chuyển đổi số chủ trì các nội dung kỹ thuật."
+      },
+      {
+       "loai": "doan",
+       "text": "Một số điểm cần lưu ý: (i) Thời hạn chuẩn hóa dữ liệu thủ tục hành chính và xử lý phản ánh, kiến nghị được xác định là Quý II/2027 theo Quyết định số 1949/QĐ-TTg (Công văn số 9257/BTP-CNTT ghi Quý IV/2027), bảo đảm tuân thủ văn bản có giá trị pháp lý cao hơn; (ii) Kỳ báo cáo quý đầu tiên có thể là ngày 15/12/2026 nếu Bộ Tư pháp yêu cầu báo cáo Quý IV/2026."
+      },
+      {
+       "loai": "muc",
+       "text": "4. Kiến nghị"
+      },
+      {
+       "loai": "doan",
+       "text": "Vụ Pháp chế kính trình Bộ trưởng xem xét, ký ban hành Quyết định ban hành Kế hoạch (dự thảo kèm theo); đồng thời ký Công văn cử Vụ Pháp chế là đơn vị đầu mối gửi Bộ Tư pháp trước ngày 31/12/2026."
+      },
+      {
+       "loai": "doan",
+       "text": "Kính trình Bộ trưởng xem xét, quyết định./."
+      },
+      {
+       "loai": "ky",
+       "noi_nhan": [
+        "- Như trên;",
+        "- Thứ trưởng [phụ trách] (để b/c);",
+        "- Lưu: PC."
+       ],
+       "chuc_vu": [
+        "VỤ TRƯỞNG"
+       ],
+       "ten": "[Họ và tên]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten_file": "03_Phieu ra soat noi bo.docx",
+   "phan": [
+    {
+     "kho": "doc",
+     "khoi": [
+      {
+       "loai": "giua",
+       "dong": [
+        "PHIẾU RÀ SOÁT NỘI BỘ"
+       ],
+       "dam": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Dự thảo Kế hoạch triển khai Quyết định số 1949/QĐ-TTg của Bộ Nông nghiệp và Môi trường"
+       ],
+       "nghieng": true
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "(Tài liệu làm việc, không ban hành)"
+       ],
+       "nghieng": true,
+       "co": 12
+      },
+      {
+       "loai": "muc",
+       "text": "1. Hồ sơ đã rà soát"
+      },
+      {
+       "loai": "doan",
+       "text": "- Quyết định số 1949/QĐ-TTg ngày 08/10/2026 (file 1949.pdf, 18 trang, bản scan – đọc từ ảnh, không có lớp chữ)."
+      },
+      {
+       "loai": "doan",
+       "text": "- Công văn số 9257/BTP-CNTT ngày 18/11/2026 kèm Phụ lục I (danh mục nhiệm vụ của các bộ) và Phụ lục II (biểu mẫu danh mục dữ liệu)."
+      },
+      {
+       "loai": "doan",
+       "text": "- Quyết định số 2472/QĐ-BTP ngày 11/11/2026 kèm Kế hoạch và Phụ lục của Bộ Tư pháp (dùng làm mẫu tham khảo)."
+      },
+      {
+       "loai": "muc",
+       "text": "2. Điểm vênh giữa các văn bản"
+      },
+      {
+       "loai": "bang",
+       "cot": [
+        {
+         "ten": "TT",
+         "rong": 1.0,
+         "can": "giua"
+        },
+        {
+         "ten": "Nội dung",
+         "rong": 6.2
+        },
+        {
+         "ten": "Phát hiện / cách xử lý",
+         "rong": 6.6
+        },
+        {
+         "ten": "Mức tin cậy",
+         "rong": 2.7,
+         "can": "giua"
+        }
+       ],
+       "co": 11,
+       "dong": [
+        [
+         "1",
+         "Dữ liệu thủ tục hành chính: QĐ 1949 (PL II, dòng 11) – Bộ Công an chủ trì, Quý II/2027.",
+         "CV 9257 (PL I mục 4.7) và KH 2472 (mục 3.2.13) ghi Quý IV/2027. Dự thảo theo QĐ 1949 (Quý II/2027).",
+         "Cao"
+        ],
+        [
+         "2",
+         "Dữ liệu phản ánh kiến nghị: QĐ 1949 (dòng 10) – BTP, Bộ Công an chủ trì; các bộ phối hợp; Quý II/2027.",
+         "CV 9257 tách mục 3.5 (các bộ, thường xuyên) và 4.6 (Bộ Công an, Quý IV/2027). Dự thảo: hoàn thành tồn đọng Quý II/2027, sau đó thường xuyên.",
+         "Cao"
+        ],
+        [
+         "3",
+         "Nhóm nhân lực: QĐ 1949 ghi giai đoạn 2026 - 2030.",
+         "KH 2472 ghi 2027 - 2030. Không ảnh hưởng nhiệm vụ của Bộ.",
+         "Cao"
+        ],
+        [
+         "4",
+         "Kỳ báo cáo quý: “trước ngày 15 của tháng cuối quý” (CV 9257 mục 4).",
+         "Nếu áp dụng từ Quý IV/2026 thì hạn là 15/12/2026 – cần hỏi Cục CNTT, Bộ Tư pháp.",
+         "Trung bình"
+        ],
+        [
+         "5",
+         "Phụ lục I, II của CV 9257 để trống số, ngày ở dòng “Kèm theo”.",
+         "Chỉ có dấu số 9257 đóng bên cạnh; không ảnh hưởng nội dung.",
+         "Cao"
+        ],
+        [
+         "6",
+         "Lỗi chính tả trong KH 2472 (“pháp pháp phê duyệt”, “cạnh ranh”, “duy luận”, “thưởng xuyên”).",
+         "Không sao chép vào dự thảo của Bộ.",
+         "Cao"
+        ]
+       ]
+      },
+      {
+       "loai": "muc",
+       "text": "3. Điểm cần kiểm tra trước khi trình"
+      },
+      {
+       "loai": "bang",
+       "cot": [
+        {
+         "ten": "TT",
+         "rong": 1.0,
+         "can": "giua"
+        },
+        {
+         "ten": "Nội dung",
+         "rong": 6.2
+        },
+        {
+         "ten": "Việc cần làm",
+         "rong": 6.6
+        },
+        {
+         "ten": "Mức",
+         "rong": 2.7,
+         "can": "giua"
+        }
+       ],
+       "co": 11,
+       "dong": [
+        [
+         "1",
+         "Căn cứ chức năng, nhiệm vụ của Bộ: Nghị định số 35/2025/NĐ-CP.",
+         "Kiểm tra văn bản sửa đổi, bổ sung mới nhất (nếu có) trước khi trình ký.",
+         "Trung bình"
+        ],
+        [
+         "2",
+         "Tên đơn vị: Cục Chuyển đổi số, Văn phòng Bộ, Vụ Kế hoạch - Tài chính, Vụ Tổ chức cán bộ, Vụ Khoa học và Công nghệ, Đảng ủy Bộ.",
+         "Đối chiếu với cơ cấu tổ chức hiện hành của Bộ.",
+         "Trung bình"
+        ],
+        [
+         "3",
+         "Văn phòng Bộ chủ trì dữ liệu TTHC, văn bản hành chính.",
+         "Xác nhận đơn vị đang làm đầu mối kiểm soát TTHC và quản lý Hệ thống quản lý văn bản và điều hành.",
+         "Trung bình"
+        ],
+        [
+         "4",
+         "Mốc nội bộ: đơn vị gửi biểu thống kê trước 08/01/2027; báo cáo quý trước ngày 10 tháng cuối quý.",
+         "Mốc do Vụ Pháp chế đề xuất để kịp tổng hợp; có thể điều chỉnh.",
+         "Đề xuất"
+        ],
+        [
+         "5",
+         "Chưa có nhiệm vụ riêng cho dữ liệu chuyên ngành, quyết định xử phạt VPHC thuộc lĩnh vực của Bộ.",
+         "Theo phạm vi đã chọn. Khi lập Danh mục (biểu PL II, dòng 6) các đơn vị vẫn kê khai các dữ liệu này.",
+         "Lưu ý"
+        ],
+        [
+         "6",
+         "Người ký: KT. Bộ trưởng – Thứ trưởng phụ trách.",
+         "Điền họ tên Thứ trưởng phụ trách.",
+         "Bổ sung"
+        ]
+       ]
+      },
+      {
+       "loai": "muc",
+       "text": "4. Các mốc gấp"
+      },
+      {
+       "loai": "doan",
+       "text": "- 15/12/2026: báo cáo quý (nếu Bộ Tư pháp yêu cầu báo cáo Quý IV/2026)."
+      },
+      {
+       "loai": "doan",
+       "text": "- 31/12/2026: ban hành Kế hoạch; gửi Công văn cử đơn vị đầu mối về Bộ Tư pháp (qua Cục Công nghệ thông tin)."
+      },
+      {
+       "loai": "doan",
+       "text": "- 15/01/2027: gửi Danh mục dữ liệu pháp luật theo biểu Phụ lục II Công văn số 9257/BTP-CNTT."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten_file": "04_Du thao CV cu dau moi gui Bo Tu phap.docx",
+   "phan": [
+    {
+     "kho": "doc",
+     "khoi": [
+      {
+       "loai": "tieu_de",
+       "so": "Số:        /BNNMT-PC",
+       "ngay": "Hà Nội, ngày      tháng      năm 2026",
+       "trich_yeu": [
+        "V/v cử đơn vị đầu mối và thông báo",
+        "Kế hoạch triển khai Quyết định số",
+        "1949/QĐ-TTg ngày 08/10/2026 của",
+        "Thủ tướng Chính phủ"
+       ]
+      },
+      {
+       "loai": "trong"
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Kính gửi: Bộ Tư pháp (Cục Công nghệ thông tin)."
+       ],
+       "truoc": 6
+      },
+      {
+       "loai": "doan",
+       "text": "Thực hiện Công văn số 9257/BTP-CNTT ngày 18/11/2026 của Bộ Tư pháp về việc hướng dẫn triển khai Quyết định số 1949/QĐ-TTg ngày 08/10/2026 của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng Cơ sở dữ liệu lớn về pháp luật”, Bộ Nông nghiệp và Môi trường thông báo như sau:"
+      },
+      {
+       "loai": "muc",
+       "text": "1. Về Kế hoạch triển khai"
+      },
+      {
+       "loai": "doan",
+       "text": "Bộ Nông nghiệp và Môi trường đã ban hành Quyết định số [số]/QĐ-BNNMT ngày [ngày]/12/2026 ban hành Kế hoạch triển khai Quyết định số 1949/QĐ-TTg, trong đó phân công cụ thể đơn vị chủ trì, phối hợp, sản phẩm và thời hạn hoàn thành từng nhiệm vụ (gửi kèm theo)."
+      },
+      {
+       "loai": "muc",
+       "text": "2. Về đơn vị đầu mối"
+      },
+      {
+       "loai": "doan",
+       "text": "Bộ Nông nghiệp và Môi trường cử Vụ Pháp chế là đơn vị đầu mối chịu trách nhiệm theo dõi, điều phối triển khai Đề án tại Bộ, cụ thể:"
+      },
+      {
+       "loai": "doan",
+       "text": "- Lãnh đạo phụ trách: Ông/Bà [họ và tên], [chức vụ], Vụ Pháp chế; điện thoại: [số điện thoại]; thư điện tử: [địa chỉ thư]."
+      },
+      {
+       "loai": "doan",
+       "text": "- Chuyên viên đầu mối: Ông/Bà [họ và tên], [chức vụ], Vụ Pháp chế; điện thoại: [số điện thoại]; thư điện tử: [địa chỉ thư]."
+      },
+      {
+       "loai": "doan",
+       "text": "- Đầu mối kỹ thuật (kết nối, chia sẻ, đồng bộ dữ liệu): Ông/Bà [họ và tên], [chức vụ], Cục Chuyển đổi số; điện thoại: [số điện thoại]; thư điện tử: [địa chỉ thư]."
+      },
+      {
+       "loai": "muc",
+       "text": "3. Về Danh mục dữ liệu pháp luật"
+      },
+      {
+       "loai": "doan",
+       "text": "Bộ Nông nghiệp và Môi trường đang chỉ đạo các đơn vị thuộc Bộ rà soát, thống kê dữ liệu pháp luật thuộc phạm vi quản lý theo biểu mẫu tại Phụ lục II Công văn số 9257/BTP-CNTT; Danh mục dữ liệu pháp luật của Bộ sẽ được gửi Bộ Tư pháp trước ngày 15/01/2027."
+      },
+      {
+       "loai": "doan",
+       "text": "Bộ Nông nghiệp và Môi trường trân trọng thông báo để Bộ Tư pháp biết, phối hợp./."
+      },
+      {
+       "loai": "ky",
+       "noi_nhan": [
+        "- Như trên;",
+        "- Bộ trưởng (để b/c);",
+        "- Thứ trưởng [phụ trách];",
+        "- Cục Chuyển đổi số;",
+        "- Lưu: VT, PC."
+       ],
+       "chuc_vu": [
+        "KT. BỘ TRƯỞNG",
+        "THỨ TRƯỞNG"
+       ],
+       "ten": "[Họ và tên Thứ trưởng phụ trách]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten_file": "05_Du thao CV noi bo de nghi don vi thong ke du lieu.docx",
+   "phan": [
+    {
+     "kho": "doc",
+     "khoi": [
+      {
+       "loai": "tieu_de",
+       "so": "Số:        /BNNMT-PC",
+       "ngay": "Hà Nội, ngày      tháng      năm 2026",
+       "trich_yeu": [
+        "V/v rà soát, thống kê Danh mục",
+        "dữ liệu pháp luật phục vụ xây dựng",
+        "Cơ sở dữ liệu lớn về pháp luật"
+       ]
+      },
+      {
+       "loai": "trong"
+      },
+      {
+       "loai": "giua",
+       "dong": [
+        "Kính gửi: Các Cục, Vụ, Văn phòng Bộ và các đơn vị thuộc Bộ."
+       ],
+       "truoc": 6
+      },
+      {
+       "loai": "doan",
+       "text": "Thực hiện Quyết định số 1949/QĐ-TTg ngày 08/10/2026 của Thủ tướng Chính phủ phê duyệt “Đề án xây dựng Cơ sở dữ liệu lớn về pháp luật”, Công văn số 9257/BTP-CNTT ngày 18/11/2026 của Bộ Tư pháp và Kế hoạch triển khai của Bộ ban hành kèm theo Quyết định số [số]/QĐ-BNNMT ngày [ngày]/12/2026, để kịp tổng hợp Danh mục dữ liệu pháp luật của Bộ gửi Bộ Tư pháp trước ngày 15/01/2027, Bộ đề nghị các đơn vị thực hiện các nội dung sau:"
+      },
+      {
+       "loai": "doan",
+       "text": "**1. Rà soát, thống kê dữ liệu pháp luật** thuộc phạm vi quản lý của đơn vị theo biểu mẫu gửi kèm (tệp Excel “Bieu mau Danh muc du lieu phap luat”), gồm 06 nhóm dữ liệu:"
+      },
+      {
+       "loai": "doan",
+       "text": "- Văn bản quy phạm pháp luật do đơn vị chủ trì soạn thảo;"
+      },
+      {
+       "loai": "doan",
+       "text": "- Hồ sơ xây dựng văn bản quy phạm pháp luật (thống kê riêng hồ sơ từ ngày 30/4/2025 và trước ngày 30/4/2025);"
+      },
+      {
+       "loai": "doan",
+       "text": "- Văn bản, tài liệu nghiệp vụ, hướng dẫn phổ biến, giáo dục pháp luật;"
+      },
+      {
+       "loai": "doan",
+       "text": "- Văn bản, tài liệu triển khai thi hành, theo dõi thi hành, kiểm tra, rà soát văn bản quy phạm pháp luật;"
+      },
+      {
+       "loai": "doan",
+       "text": "- Văn bản hành chính (nghị quyết, chỉ thị, quy chế, quy định, chương trình, kế hoạch...);"
+      },
+      {
+       "loai": "doan",
+       "text": "- Dữ liệu chuyên ngành khác có liên quan đến pháp luật (thủ tục hành chính, quyết định xử phạt vi phạm hành chính, cơ sở dữ liệu chuyên ngành của lĩnh vực...), mỗi loại một dòng."
+      },
+      {
+       "loai": "doan",
+       "text": "Đơn vị không có dữ liệu thuộc nhóm nào thì ghi “Không có” tại dòng tương ứng. Đối với dữ liệu đã có hệ thống thông tin, cơ sở dữ liệu riêng, đề nghị gửi kèm tài liệu thiết kế hoặc tài liệu mô tả nhóm/loại dữ liệu, cấu trúc dữ liệu hiện có."
+      },
+      {
+       "loai": "doan",
+       "text": "**2. Cục Chuyển đổi số** ngoài phần dữ liệu thuộc phạm vi quản lý, cung cấp thông tin về các hệ thống thông tin, cơ sở dữ liệu do Cục vận hành (đơn vị vận hành, dung lượng, phương thức kết nối, chia sẻ) để thống nhất phương án kết nối với Cơ sở dữ liệu lớn về pháp luật."
+      },
+      {
+       "loai": "doan",
+       "text": "**3. Cử 01 công chức đầu mối** phối hợp với Vụ Pháp chế trong quá trình triển khai Đề án (ghi tại phần đầu biểu mẫu)."
+      },
+      {
+       "loai": "doan",
+       "text": "**4. Thời hạn:** Văn bản kèm biểu mẫu gửi về Bộ (qua Vụ Pháp chế) **trước ngày 08/01/2027**; đồng thời gửi tệp Excel qua thư điện tử: [địa chỉ thư]."
+      },
+      {
+       "loai": "doan",
+       "text": "Trong quá trình thực hiện, nếu có vướng mắc, đề nghị liên hệ Ông/Bà [họ và tên], Vụ Pháp chế; điện thoại: [số điện thoại]."
+      },
+      {
+       "loai": "doan",
+       "text": "Đề nghị các đơn vị quan tâm, phối hợp thực hiện./."
+      },
+      {
+       "loai": "ky",
+       "noi_nhan": [
+        "- Như trên;",
+        "- Thứ trưởng [phụ trách] (để b/c);",
+        "- Lưu: VT, PC."
+       ],
+       "chuc_vu": [
+        "TL. BỘ TRƯỞNG",
+        "VỤ TRƯỞNG VỤ PHÁP CHẾ"
+       ],
+       "ten": "[Họ và tên]"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

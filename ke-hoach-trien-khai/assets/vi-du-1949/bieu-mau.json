@@ -1,0 +1,190 @@
+{
+ "ten_file": "06_Bieu mau Danh muc du lieu phap luat.xlsx",
+ "tieu_de": "BIỂU MẪU RÀ SOÁT, THỐNG KÊ DANH MỤC DỮ LIỆU PHÁP LUẬT",
+ "tieu_de_huong_dan": "HƯỚNG DẪN ĐIỀN BIỂU MẪU RÀ SOÁT, THỐNG KÊ DANH MỤC DỮ LIỆU PHÁP LUẬT",
+ "nguon": "(Theo Phụ lục II kèm theo Công văn số 9257/BTP-CNTT ngày 18/11/2026 của Bộ Tư pháp)",
+ "thong_tin_dau": [
+  "1. Tên đơn vị:",
+  "2. Đầu mối liên hệ - Họ, tên:",
+  "    Đơn vị công tác:",
+  "    Chức vụ:",
+  "    Số điện thoại:",
+  "    Email:"
+ ],
+ "nhan_bang": "3. Thống kê danh mục dữ liệu:",
+ "cot": [
+  {
+   "ten": "STT",
+   "rong": 6
+  },
+  {
+   "ten": "Nhóm dữ liệu pháp luật (theo Phụ lục I kèm theo Quyết định số 1949/QĐ-TTg)",
+   "rong": 32
+  },
+  {
+   "ten": "Tên hệ thống thông tin/cơ sở dữ liệu đang quản lý (nếu có riêng)",
+   "rong": 24
+  },
+  {
+   "ten": "Đơn vị vận hành hệ thống thông tin/cơ sở dữ liệu (nếu đã có hệ thống/cơ sở dữ liệu riêng)",
+   "rong": 20
+  },
+  {
+   "ten": "Số lượng văn bản hoặc hồ sơ (đã số hóa và chưa số hóa)",
+   "rong": 14
+  },
+  {
+   "ten": "Số lượng bản ghi/dữ liệu đã số hóa, dung lượng dữ liệu (GB)",
+   "rong": 16
+  },
+  {
+   "ten": "Phạm vi thời gian văn bản, hồ sơ, dữ liệu (Từ năm … đến năm …)",
+   "rong": 15
+  },
+  {
+   "ten": "Tỷ lệ văn bản, hồ sơ đã số hóa (%)",
+   "rong": 11
+  },
+  {
+   "ten": "Tình trạng chuẩn hóa và làm sạch (dữ liệu thô, đã làm sạch, đã chuẩn hóa hoặc chưa xác định)",
+   "rong": 18
+  },
+  {
+   "ten": "Phân loại dữ liệu (dữ liệu dùng chung, dùng riêng hoặc dữ liệu mở)",
+   "rong": 16
+  },
+  {
+   "ten": "Phương thức chia sẻ, kết nối",
+   "rong": 18
+  },
+  {
+   "ten": "Khó khăn, vướng mắc, đề xuất",
+   "rong": 26
+  }
+ ],
+ "dong": [
+  {
+   "stt": "1",
+   "ten": "Văn bản quy phạm pháp luật",
+   "nhom": false
+  },
+  {
+   "stt": "2",
+   "ten": "Hồ sơ xây dựng văn bản quy phạm pháp luật",
+   "nhom": true
+  },
+  {
+   "stt": "2.1",
+   "ten": "Hồ sơ của văn bản ban hành từ ngày 30/4/2025",
+   "nhom": false
+  },
+  {
+   "stt": "2.2",
+   "ten": "Hồ sơ của văn bản ban hành trước ngày 30/4/2025",
+   "nhom": false
+  },
+  {
+   "stt": "3",
+   "ten": "Văn bản, tài liệu nghiệp vụ, hướng dẫn phổ biến, giáo dục pháp luật",
+   "nhom": false
+  },
+  {
+   "stt": "4",
+   "ten": "Văn bản, tài liệu triển khai thi hành, theo dõi việc thi hành, hướng dẫn áp dụng, hướng dẫn chuyên môn nghiệp vụ thi hành, kết quả sơ kết, tổng kết việc thi hành văn bản quy phạm pháp luật; văn bản, tài liệu kiểm tra, rà soát văn bản quy phạm pháp luật",
+   "nhom": false
+  },
+  {
+   "stt": "5",
+   "ten": "Văn bản hành chính (nghị quyết, chỉ thị, quy chế, quy định, chương trình, kế hoạch…)",
+   "nhom": false
+  },
+  {
+   "stt": "6",
+   "ten": "Dữ liệu chuyên ngành khác (mỗi loại riêng 1 dòng)",
+   "nhom": true
+  },
+  {
+   "stt": "6.1",
+   "ten": "Dữ liệu về thủ tục hành chính",
+   "nhom": false
+  },
+  {
+   "stt": "6.2",
+   "ten": "Quyết định xử phạt vi phạm hành chính",
+   "nhom": false
+  },
+  {
+   "stt": "6.3",
+   "ten": "Dữ liệu phản ánh, kiến nghị",
+   "nhom": false
+  },
+  {
+   "stt": "6.4",
+   "ten": "[Cơ sở dữ liệu chuyên ngành khác — ghi rõ tên]",
+   "nhom": false
+  },
+  {
+   "stt": "6.5",
+   "ten": "[Cơ sở dữ liệu chuyên ngành khác — ghi rõ tên]",
+   "nhom": false
+  },
+  {
+   "stt": "6.6",
+   "ten": "[Cơ sở dữ liệu chuyên ngành khác — ghi rõ tên]",
+   "nhom": false
+  }
+ ],
+ "danh_sach": {
+  "9": [
+   "Dữ liệu thô",
+   "Đã làm sạch",
+   "Đã chuẩn hóa",
+   "Chưa xác định"
+  ],
+  "10": [
+   "Dữ liệu dùng chung",
+   "Dữ liệu dùng riêng",
+   "Dữ liệu mở"
+  ],
+  "11": [
+   "API/tích hợp tự động",
+   "Trao đổi tệp dữ liệu",
+   "Tiếp nhận thủ công",
+   "Chưa có"
+  ]
+ },
+ "cot_ty_le": [
+  8
+ ],
+ "luu_y": "Lưu ý: Đối với các dữ liệu chuyên ngành khác, trường hợp đã có hệ thống thông tin, cơ sở dữ liệu, đề nghị cung cấp bổ sung các tài liệu thiết kế hoặc tài liệu mô tả các nhóm/loại dữ liệu, cấu trúc dữ liệu hiện có.",
+ "huong_dan": [
+  "1. Mỗi đơn vị điền vào sheet “Bieu thong ke”; chỉ điền vào các ô NỀN VÀNG. Không sửa tiêu đề cột, không xóa dòng nhóm.",
+  "2. Phần đầu biểu: ghi tên đơn vị và thông tin công chức đầu mối (họ tên, đơn vị, chức vụ, điện thoại, thư điện tử).",
+  "3. Nhóm không có dữ liệu: ghi “Không có” tại cột (5) của dòng tương ứng.",
+  "4. Nhóm 2 thống kê riêng hồ sơ của văn bản ban hành từ ngày 30/4/2025 (dòng 2.1) và trước ngày 30/4/2025 (dòng 2.2).",
+  "5. Nhóm 6 (dữ liệu chuyên ngành khác): mỗi loại dữ liệu/cơ sở dữ liệu ghi một dòng; sửa nội dung trong ngoặc vuông […] thành tên cụ thể; xóa trắng dòng không dùng.",
+  "6. Cột (8) nhập tỷ lệ phần trăm, ví dụ 85%. Các cột (9), (10), (11) chọn trong danh sách thả xuống; có thể gõ nội dung khác nếu không phù hợp.",
+  "7. Dữ liệu đã có hệ thống thông tin/cơ sở dữ liệu riêng: gửi kèm tài liệu thiết kế hoặc tài liệu mô tả nhóm/loại dữ liệu, cấu trúc dữ liệu hiện có.",
+  "!8. Gửi văn bản kèm tệp này về Bộ (qua Vụ Pháp chế) trước ngày 08/01/2027; tệp Excel gửi qua thư điện tử: [địa chỉ thư].",
+  "9. Sheet “Tong hop” dành cho Vụ Pháp chế tổng hợp số liệu của các đơn vị; các đơn vị không điền."
+ ],
+ "vi_du": [
+  "1",
+  "Văn bản quy phạm pháp luật",
+  "Hệ thống quản lý văn bản và điều hành của Bộ",
+  "Văn phòng Bộ",
+  "1.250 văn bản",
+  "1.100 bản ghi; 12 GB",
+  "Từ năm 2008 đến năm 2026",
+  0.88,
+  "Đã làm sạch",
+  "Dữ liệu dùng chung",
+  "Tiếp nhận thủ công",
+  "Văn bản trước năm 2008 chỉ có bản giấy, cần kinh phí số hóa"
+ ],
+ "tong_hop": {
+  "tieu_de": "TỔNG HỢP DANH MỤC DỮ LIỆU PHÁP LUẬT CỦA BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+  "ghi_chu": "(Vụ Pháp chế tổng hợp từ biểu của các đơn vị; mỗi đơn vị, mỗi nhóm dữ liệu một dòng; gửi Bộ Tư pháp trước ngày 15/01/2027)",
+  "so_dong": 60
+ }
+}
