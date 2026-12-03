@@ -1,0 +1,30 @@
+{
+  "title": "Ngôn Ngữ Điện Ảnh Cho AI Tạo Ảnh",
+  "output": "~/Downloads/Ten Tai Lieu (Ebook).pdf",
+  "series": "Kiến thức nền AI",
+  "year": 2026,
+  "cover": {
+    "kicker": "Cẩm nang · Midjourney &amp; AI tạo ảnh",
+    "title_html": "Ngôn Ngữ Điện Ảnh<br>Cho AI Tạo Ảnh",
+    "subtitle_html": "Phơi sáng · Góc máy · Ống kính · Màu sắc · Phim · Ánh sáng<br>và cách viết prompt như một đạo diễn hình ảnh",
+    "source": "Dựa trên chuỗi bài giảng của [tác giả gốc]",
+    "images": [
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg",
+      "img/sample.jpg"
+    ]
+  },
+  "footer_note": "Tài liệu học tập, phi thương mại.",
+  "byline": "Biên soạn: [tên người hoặc đơn vị]",
+  "logo": "",
+  "logo_dark": ""
+}

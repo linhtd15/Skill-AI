@@ -1,0 +1,8 @@
+{
+  "_note": "Bộ nhận diện mặc định cho mọi sản phẩm (slide, ebook, landing). Bản thảo ban-thao.json có thể ghi đè byline, logo, logo_dark.",
+  "name": "LINH",
+  "byline": "",
+  "logo": "logo/logo.png",
+  "logo_dark": "logo/logo-toi.png",
+  "footer_note": ""
+}
